@@ -2,7 +2,7 @@
 Our directory for the CSUS website
 # CSUS Website
 
-This repo is **csus.ca**: the club website and every project page under it, including Project Pinpoint at `csus.ca/projects/pinpoint`. Everything web-related lives here. The Pinpoint turret app (C++) has its own repo.
+This repo is **csus.ca**: the club website and every project page under it, including Project Pinpoint at `csus.ca/projects/pinpoint`. Everything web-related lives here. The Pinpoint turret app (C++) a seperate repo.
 
 ## How the repo is organized
 
