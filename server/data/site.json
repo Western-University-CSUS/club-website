@@ -1,0 +1,13 @@
+{
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "Pinpoint", "href": "/projects/pinpoint" }
+  ],
+  "hero": {
+    "title": "CSUS",
+    "subtitle": "Temporary hero text",
+    "button_label": "See our projects",
+    "button_link": "/projects"
+  }
+}
