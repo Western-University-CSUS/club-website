@@ -7,7 +7,7 @@ This repo is **csus.ca**: the club website and every project page under it, incl
 ## How the repo is organized
 
 ```
-csus-website/
+club-website/
 ├── client/                  # the website people see (React + Vite)
 │   ├── src/
 │   │   ├── pages/
@@ -48,7 +48,7 @@ You need **Git**, **Node.js** (LTS version) and **Python 3.11+**.
 
 ```bash
 git clone <repo URL>
-cd csus-website
+cd club-website
 ```
 
 **Run the website** (terminal 1):
